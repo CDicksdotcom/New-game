@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Chip Dickles: Storm Runner</title>
+  <meta name="theme-color" content="#0b0f1a">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="top">
+    <h1>CHIP DICKLES <span>Storm Runner</span></h1>
+    <div class="controls">
+      <button id="btnStart">Start / Pause</button>
+      <button id="btnMute">Mute</button>
+      <a class="btn" href="https://cdickscomdomainonly.wordpress.com" target="_blank" rel="noopener">Back to Site</a>
+    </div>
+    <p class="hint">Tap/click to shoot ⚡ • Move with WASD/Arrows • P: pause • Add to Home Screen for full-screen mobile play</p>
+  </header>
+  <main>
+    <div class="hud">
+      <div id="score">Score: 0</div>
+      <div id="health">Health: 3</div>
+      <div id="hiscore">Best: 0</div>
+    </div>
+    <canvas id="game" width="960" height="540"></canvas>
+  </main>
+  <footer class="foot">© Chip Dickles — Weather-themed arcade runner</footer>
+  <script src="game.js"></script>
+</body>
+</html>
